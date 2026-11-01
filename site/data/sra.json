@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 153600292398000000,
-      "formatted_value": "153.6 PB",
+      "current_value": 154517169403000000,
+      "formatted_value": "154.5 PB",
       "description": "Total sequenced bases in SRA"
     }
   ],
@@ -88,44 +88,44 @@
         },
         {
           "date": "2020-01-01",
-          "cumulative": 46493302754000000,
-          "value": 12424066543000000
+          "cumulative": 46493368950000000,
+          "value": 12424132739000000
         },
         {
           "date": "2021-01-01",
-          "cumulative": 61344204389000000,
+          "cumulative": 61344270585000000,
           "value": 14850901635000000
         },
         {
           "date": "2022-01-01",
-          "cumulative": 73853322395000000,
-          "value": 12509118006000000
+          "cumulative": 73853129076000000,
+          "value": 12508858491000000
         },
         {
           "date": "2023-01-01",
-          "cumulative": 88762937096000000,
-          "value": 14909614701000000
+          "cumulative": 88762741907000000,
+          "value": 14909612831000000
         },
         {
           "date": "2024-01-01",
-          "cumulative": 107283947729000000,
-          "value": 18521010633000000
+          "cumulative": 107279581017000000,
+          "value": 18516839110000000
         },
         {
           "date": "2025-01-01",
-          "cumulative": 129958776502000000,
-          "value": 22674828773000000
+          "cumulative": 129955316736000000,
+          "value": 22675735719000000
         },
         {
           "date": "2026-01-01",
-          "cumulative": 153600292398000000,
-          "value": 23641515896000000
+          "cumulative": 154517169403000000,
+          "value": 24561852667000000
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-10-25T07:11:50.012974Z",
+    "last_updated": "2026-11-01T08:36:15.891822Z",
     "update_frequency": "weekly",
     "data_license": "Public Domain"
   }
