@@ -12,8 +12,8 @@
       "id": "structures",
       "name": "Protein Structures",
       "unit": "structures",
-      "current_value": 261991,
-      "formatted_value": "262.0K",
+      "current_value": 262922,
+      "formatted_value": "262.9K",
       "description": "Total 3D macromolecular structures"
     }
   ],
@@ -158,129 +158,129 @@
         },
         {
           "date": "2003-01-01",
-          "cumulative": 23531,
-          "value": 4144
+          "cumulative": 23530,
+          "value": 4143
         },
         {
           "date": "2004-01-01",
-          "cumulative": 28680,
+          "cumulative": 28679,
           "value": 5149
         },
         {
           "date": "2005-01-01",
-          "cumulative": 34014,
+          "cumulative": 34013,
           "value": 5334
         },
         {
           "date": "2006-01-01",
-          "cumulative": 40419,
+          "cumulative": 40418,
           "value": 6405
         },
         {
           "date": "2007-01-01",
-          "cumulative": 47553,
+          "cumulative": 47552,
           "value": 7134
         },
         {
           "date": "2008-01-01",
-          "cumulative": 54455,
+          "cumulative": 54454,
           "value": 6902
         },
         {
           "date": "2009-01-01",
-          "cumulative": 61743,
+          "cumulative": 61742,
           "value": 7288
         },
         {
           "date": "2010-01-01",
-          "cumulative": 69485,
+          "cumulative": 69484,
           "value": 7742
         },
         {
           "date": "2011-01-01",
-          "cumulative": 77409,
+          "cumulative": 77408,
           "value": 7924
         },
         {
           "date": "2012-01-01",
-          "cumulative": 86159,
+          "cumulative": 86158,
           "value": 8750
         },
         {
           "date": "2013-01-01",
-          "cumulative": 95497,
+          "cumulative": 95496,
           "value": 9338
         },
         {
           "date": "2014-01-01",
-          "cumulative": 105048,
+          "cumulative": 105047,
           "value": 9551
         },
         {
           "date": "2015-01-01",
-          "cumulative": 114290,
+          "cumulative": 114289,
           "value": 9242
         },
         {
           "date": "2016-01-01",
-          "cumulative": 125093,
+          "cumulative": 125092,
           "value": 10803
         },
         {
           "date": "2017-01-01",
-          "cumulative": 136154,
+          "cumulative": 136153,
           "value": 11061
         },
         {
           "date": "2018-01-01",
-          "cumulative": 147323,
+          "cumulative": 147322,
           "value": 11169
         },
         {
           "date": "2019-01-01",
-          "cumulative": 158802,
+          "cumulative": 158801,
           "value": 11479
         },
         {
           "date": "2020-01-01",
-          "cumulative": 172802,
+          "cumulative": 172801,
           "value": 14000
         },
         {
           "date": "2021-01-01",
-          "cumulative": 185386,
+          "cumulative": 185385,
           "value": 12584
         },
         {
           "date": "2022-01-01",
-          "cumulative": 199670,
+          "cumulative": 199669,
           "value": 14284
         },
         {
           "date": "2023-01-01",
-          "cumulative": 214168,
+          "cumulative": 214167,
           "value": 14498
         },
         {
           "date": "2024-01-01",
-          "cumulative": 229622,
+          "cumulative": 229621,
           "value": 15454
         },
         {
           "date": "2025-01-01",
-          "cumulative": 247222,
-          "value": 17600
+          "cumulative": 247220,
+          "value": 17599
         },
         {
           "date": "2026-01-01",
-          "cumulative": 261991,
-          "value": 14769
+          "cumulative": 262922,
+          "value": 15702
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-01T08:36:25.817290Z",
+    "last_updated": "2026-11-08T08:28:58.869526Z",
     "update_frequency": "weekly",
     "data_license": "CC0 1.0"
   }

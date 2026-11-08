@@ -12,8 +12,8 @@
       "id": "sequences",
       "name": "Protein Sequences",
       "unit": "sequences",
-      "current_value": 150006383,
-      "formatted_value": "150M",
+      "current_value": 154222205,
+      "formatted_value": "154M",
       "description": "Total protein sequences in UniProtKB"
     }
   ],
@@ -98,14 +98,14 @@
         },
         {
           "date": "2026-01-01",
-          "cumulative": 150006383,
-          "value": -103199788
+          "cumulative": 154222205,
+          "value": -98983966
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-01T08:39:12.005845Z",
+    "last_updated": "2026-11-08T08:37:12.746180Z",
     "update_frequency": "monthly",
     "data_license": "CC BY 4.0"
   }
