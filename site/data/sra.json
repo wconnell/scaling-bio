@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 155773357531000000,
-      "formatted_value": "155.8 PB",
+      "current_value": 156203619163000000,
+      "formatted_value": "156.2 PB",
       "description": "Total sequenced bases in SRA"
     }
   ],
@@ -83,49 +83,49 @@
         },
         {
           "date": "2019-01-01",
-          "cumulative": 34069003563000000,
-          "value": 10942674215000000
+          "cumulative": 34069006265000000,
+          "value": 10942676917000000
         },
         {
           "date": "2020-01-01",
-          "cumulative": 46494225624000000,
-          "value": 12425222061000000
+          "cumulative": 46494249269000000,
+          "value": 12425243004000000
         },
         {
           "date": "2021-01-01",
-          "cumulative": 61345111889000000,
-          "value": 14850886265000000
+          "cumulative": 61345134179000000,
+          "value": 14850884910000000
         },
         {
           "date": "2022-01-01",
-          "cumulative": 73854143961000000,
-          "value": 12509032072000000
+          "cumulative": 73853786732000000,
+          "value": 12508652553000000
         },
         {
           "date": "2023-01-01",
-          "cumulative": 88763817506000000,
-          "value": 14909673545000000
+          "cumulative": 88763459822000000,
+          "value": 14909673090000000
         },
         {
           "date": "2024-01-01",
-          "cumulative": 107280795369000000,
-          "value": 18516977863000000
+          "cumulative": 107280493941000000,
+          "value": 18517034119000000
         },
         {
           "date": "2025-01-01",
-          "cumulative": 129954803109000000,
-          "value": 22674007740000000
+          "cumulative": 129955776246000000,
+          "value": 22675282305000000
         },
         {
           "date": "2026-01-01",
-          "cumulative": 155773357531000000,
-          "value": 25818554422000000
+          "cumulative": 156203619163000000,
+          "value": 26247842917000000
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-15T08:44:20.899126Z",
+    "last_updated": "2026-11-22T09:13:55.762313Z",
     "update_frequency": "weekly",
     "data_license": "Public Domain"
   }
