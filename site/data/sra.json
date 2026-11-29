@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 156203619163000000,
-      "formatted_value": "156.2 PB",
+      "current_value": 156687054592000000,
+      "formatted_value": "156.7 PB",
       "description": "Total sequenced bases in SRA"
     }
   ],
@@ -83,49 +83,49 @@
         },
         {
           "date": "2019-01-01",
-          "cumulative": 34069006265000000,
-          "value": 10942676917000000
+          "cumulative": 34069005849000000,
+          "value": 10942676501000000
         },
         {
           "date": "2020-01-01",
-          "cumulative": 46494249269000000,
-          "value": 12425243004000000
+          "cumulative": 46494248109000000,
+          "value": 12425242260000000
         },
         {
           "date": "2021-01-01",
-          "cumulative": 61345134179000000,
+          "cumulative": 61345133019000000,
           "value": 14850884910000000
         },
         {
           "date": "2022-01-01",
-          "cumulative": 73853786732000000,
+          "cumulative": 73853785572000000,
           "value": 12508652553000000
         },
         {
           "date": "2023-01-01",
-          "cumulative": 88763459822000000,
-          "value": 14909673090000000
+          "cumulative": 88763366764000000,
+          "value": 14909581192000000
         },
         {
           "date": "2024-01-01",
-          "cumulative": 107280493941000000,
-          "value": 18517034119000000
+          "cumulative": 107280376791000000,
+          "value": 18517010027000000
         },
         {
           "date": "2025-01-01",
-          "cumulative": 129955776246000000,
-          "value": 22675282305000000
+          "cumulative": 129955694398000000,
+          "value": 22675317607000000
         },
         {
           "date": "2026-01-01",
-          "cumulative": 156203619163000000,
-          "value": 26247842917000000
+          "cumulative": 156687054592000000,
+          "value": 26731360194000000
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T09:13:55.762313Z",
+    "last_updated": "2026-11-29T09:45:31.003148Z",
     "update_frequency": "weekly",
     "data_license": "Public Domain"
   }
