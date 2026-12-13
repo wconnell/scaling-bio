@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 157290649639000000,
-      "formatted_value": "157.3 PB",
+      "current_value": 157781518811000000,
+      "formatted_value": "157.8 PB",
       "description": "Total sequenced bases in SRA"
     }
   ],
@@ -98,34 +98,34 @@
         },
         {
           "date": "2022-01-01",
-          "cumulative": 73853592258000000,
-          "value": 12508652553000000
+          "cumulative": 73853592026000000,
+          "value": 12508652321000000
         },
         {
           "date": "2023-01-01",
-          "cumulative": 88762114754000000,
-          "value": 14908522496000000
+          "cumulative": 88771617496000000,
+          "value": 14918025470000000
         },
         {
           "date": "2024-01-01",
-          "cumulative": 107278453822000000,
-          "value": 18516339068000000
+          "cumulative": 107288427276000000,
+          "value": 18516809780000000
         },
         {
           "date": "2025-01-01",
-          "cumulative": 129957244748000000,
-          "value": 22678790926000000
+          "cumulative": 129972271803000000,
+          "value": 22683844527000000
         },
         {
           "date": "2026-01-01",
-          "cumulative": 157290649639000000,
-          "value": 27333404891000000
+          "cumulative": 157781518811000000,
+          "value": 27809247008000000
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-06T09:46:41.328225Z",
+    "last_updated": "2026-12-13T15:23:44.164474Z",
     "update_frequency": "weekly",
     "data_license": "Public Domain"
   }

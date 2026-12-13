@@ -12,8 +12,8 @@
       "id": "structures",
       "name": "Protein Structures",
       "unit": "structures",
-      "current_value": 264173,
-      "formatted_value": "264.2K",
+      "current_value": 264460,
+      "formatted_value": "264.5K",
       "description": "Total 3D macromolecular structures"
     }
   ],
@@ -273,14 +273,14 @@
         },
         {
           "date": "2026-01-01",
-          "cumulative": 264173,
-          "value": 16954
+          "cumulative": 264460,
+          "value": 17241
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-06T09:46:52.015601Z",
+    "last_updated": "2026-12-13T15:23:51.259642Z",
     "update_frequency": "weekly",
     "data_license": "CC0 1.0"
   }
