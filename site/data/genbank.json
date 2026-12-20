@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 8236878868450,
-      "formatted_value": "8.2 TB",
+      "current_value": 9384961284424,
+      "formatted_value": "9.4 TB",
       "description": "Total annotated nucleotide bases in GenBank"
     }
   ],
@@ -183,14 +183,14 @@
         },
         {
           "date": "2026-01-01",
-          "cumulative": 8236878868450,
-          "value": 1585418993042
+          "cumulative": 9384961284424,
+          "value": 2733501409016
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-13T15:25:02.808361Z",
+    "last_updated": "2026-12-20T07:31:37.084409Z",
     "update_frequency": "bimonthly",
     "data_license": "Public Domain"
   }

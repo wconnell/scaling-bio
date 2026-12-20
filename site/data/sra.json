@@ -12,8 +12,8 @@
       "id": "bases",
       "name": "Total Bases",
       "unit": "bases",
-      "current_value": 157781518811000000,
-      "formatted_value": "157.8 PB",
+      "current_value": 158509503801000000,
+      "formatted_value": "158.5 PB",
       "description": "Total sequenced bases in SRA"
     }
   ],
@@ -68,64 +68,64 @@
         },
         {
           "date": "2016-01-01",
-          "cumulative": 9222420274000000,
-          "value": 4858581303000000
+          "cumulative": 9222589491000000,
+          "value": 4858750520000000
         },
         {
           "date": "2017-01-01",
-          "cumulative": 14604508447000000,
+          "cumulative": 14604677664000000,
           "value": 5382088173000000
         },
         {
           "date": "2018-01-01",
-          "cumulative": 23126267728000000,
+          "cumulative": 23126436945000000,
           "value": 8521759281000000
         },
         {
           "date": "2019-01-01",
-          "cumulative": 34068871676000000,
+          "cumulative": 34069040893000000,
           "value": 10942603948000000
         },
         {
           "date": "2020-01-01",
-          "cumulative": 46494054795000000,
+          "cumulative": 46494224012000000,
           "value": 12425183119000000
         },
         {
           "date": "2021-01-01",
-          "cumulative": 61344939705000000,
-          "value": 14850884910000000
+          "cumulative": 61345195771000000,
+          "value": 14850971759000000
         },
         {
           "date": "2022-01-01",
-          "cumulative": 73853592026000000,
-          "value": 12508652321000000
+          "cumulative": 73853766731000000,
+          "value": 12508570960000000
         },
         {
           "date": "2023-01-01",
-          "cumulative": 88771617496000000,
-          "value": 14918025470000000
+          "cumulative": 88771524768000000,
+          "value": 14917758037000000
         },
         {
           "date": "2024-01-01",
-          "cumulative": 107288427276000000,
+          "cumulative": 107288334548000000,
           "value": 18516809780000000
         },
         {
           "date": "2025-01-01",
-          "cumulative": 129972271803000000,
-          "value": 22683844527000000
+          "cumulative": 129972821895000000,
+          "value": 22684487347000000
         },
         {
           "date": "2026-01-01",
-          "cumulative": 157781518811000000,
-          "value": 27809247008000000
+          "cumulative": 158509503801000000,
+          "value": 28536681906000000
         }
       ]
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-13T15:23:44.164474Z",
+    "last_updated": "2026-12-20T07:30:38.251740Z",
     "update_frequency": "weekly",
     "data_license": "Public Domain"
   }
